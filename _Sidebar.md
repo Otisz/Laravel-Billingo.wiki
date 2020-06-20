@@ -1,7 +1,11 @@
-### [HOME](home)
+### [HOME](Home)
 
 Partners
-- [Index](partner-index)
+- [Index](Partner-index)
+- [Store](Partner-store)
+- [Show](Partner-show)
+- [Update](Partner-update)
+- [Destroy](Partner-destroy)
 
 Product
 - [Index]()
