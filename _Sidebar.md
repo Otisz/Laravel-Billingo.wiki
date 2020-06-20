@@ -1,5 +1,7 @@
-# Partners
+### [HOME](/)
+
+Partners
 - [Index](partner-index)
 
-# Product
+Product
 - [Index]()
