@@ -1,7 +1,7 @@
 ## Index:
 
 - [Official documentation](https://app.swaggerhub.com/apis/Billingo/Billingo/3.0.4#/Partner/ListPartner)
-- [Usage](partner-list)
+- [Usage](partner-index)
 
 ```php
 \Billingo::partners()->all(array $payload)
