@@ -1,0 +1,2 @@
+# Partners
+ - [Index](partner-index)
