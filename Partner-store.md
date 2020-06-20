@@ -3,7 +3,7 @@
 
 
 ## Example Request
-```
+```php
 [
   "name" => "Szalai Dorottya"
   "address" => [
@@ -24,7 +24,7 @@
 ```
 
 ## Response
-```
+```php
 [
   "id" => 1729074804
   "name" => "Szalai Dorottya"
