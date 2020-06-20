@@ -10,6 +10,7 @@
 ## Store:
 
 - [Official documentation](https://app.swaggerhub.com/apis/Billingo/Billingo/3.0.4#/Partner/CreatePartner)
+- [Usage](partner-store)
 
 ```php
 \Billingo::clients()->store(array $clientPayload)
