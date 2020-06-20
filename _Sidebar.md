@@ -1,4 +1,4 @@
-### [HOME](/)
+### [HOME](wiki)
 
 Partners
 - [Index](partner-index)
