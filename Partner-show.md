@@ -1,6 +1,12 @@
 ## Schema
 [Official documentation](https://app.swaggerhub.com/apis/Billingo/Billingo/3.0.4#/Partner/GetPartner)
 
+## Usage
+
+```php
+\Billingo::partners()->show(int $partnerID)
+```
+
 ## Response
 ```php
 [
