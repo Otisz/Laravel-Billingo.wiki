@@ -4,7 +4,7 @@
 - [Usage](partner-index)
 
 ```php
-\Billingo::partners()->all(array $payload)
+\Billingo::partners()->index(array $payload)
 ```
 
 ## Store:
