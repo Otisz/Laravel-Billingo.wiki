@@ -2,12 +2,6 @@
 
 [Official documentation](https://app.swaggerhub.com/apis/Billingo/Billingo/3.0.4#/Partner/ListPartner)
 
-## Usage
-
-```php
-\Billingo::partners()->index(array $payload)
-```
-
 ```json
 {
   "page": {
@@ -19,6 +13,12 @@
     "default": 25
   }
 }
+```
+
+## Usage
+
+```php
+\Billingo::partners()->index(array $payload)
 ```
 
 ## Example Request
