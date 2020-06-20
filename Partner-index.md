@@ -1,5 +1,12 @@
 ## Schema
+
 [Official documentation](https://app.swaggerhub.com/apis/Billingo/Billingo/3.0.4#/Partner/ListPartner)
+
+## Usage
+
+```php
+\Billingo::partners()->index(array $payload)
+```
 
 ```json
 {
