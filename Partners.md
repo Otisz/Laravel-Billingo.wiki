@@ -34,7 +34,7 @@
 \Billingo::partners()->update(int $partnerID, array $payload)
 ```
 
-## Delete a client:
+## Destroy:
 
 - [Official documentation](https://app.swaggerhub.com/apis/Billingo/Billingo/3.0.4#/Partner/DeletePartner)
 - [Usage](partner-destroy)
