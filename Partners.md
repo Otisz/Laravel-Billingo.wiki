@@ -13,23 +13,32 @@
 - [Usage](partner-store)
 
 ```php
-\Billingo::clients()->store(array $clientPayload)
+\Billingo::partners()->store(array $payload)
 ```
 
-## Find a client:
-[Check out the official documentation](https://billingo.readthedocs.io/en/latest/clients/#list-of-clients)
+## Show:
+
+- [Official documentation](https://app.swaggerhub.com/apis/Billingo/Billingo/3.0.4#/Partner/GetPartner)
+- [Usage](partner-show)
+
 ```php
-\Billingo::clients()->find(int $clientId)
+\Billingo::partners()->show(int $partnerID)
 ```
 
-## Update a client:
-[Check out the official documentation](https://billingo.readthedocs.io/en/latest/clients/#update-a-client)
+## Update:
+
+- [Official documentation](https://app.swaggerhub.com/apis/Billingo/Billingo/3.0.4#/Partner/UpdatePartner)
+- [Usage](partner-update)
+
 ```php
-\Billingo::clients()->update(int $clientId, array $clientPayload)
+\Billingo::partners()->update(int $partnerID, array $payload)
 ```
 
 ## Delete a client:
-[Check out the official documentation](https://billingo.readthedocs.io/en/latest/clients/#delete-client)
+
+- [Official documentation](https://app.swaggerhub.com/apis/Billingo/Billingo/3.0.4#/Partner/DeletePartner)
+- [Usage](partner-destroy)
+
 ```php
-\Billingo::clients()->destroy(int $clientId)
+\Billingo::partners()->destroy(int $partnerID)
 ```
