@@ -1,6 +1,12 @@
 ## Schema
 [Official Schema](https://app.swaggerhub.com/apis/Billingo/Billingo/3.0.4#/Partner/CreatePartner)
 
+## Usage
+
+```php
+\Billingo::partners()->store(array $payload)
+```
+
 
 ## Example Request
 ```php
