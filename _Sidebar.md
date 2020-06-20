@@ -1,6 +1,6 @@
 ### [HOME](Home)
 
-Partners
+[Partners](Partners)
 - [Index](Partner-index)
 - [Store](Partner-store)
 - [Show](Partner-show)
